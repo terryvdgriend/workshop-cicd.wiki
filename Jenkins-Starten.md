@@ -29,4 +29,4 @@ Als je het bovenstaande ziet dan zal Jenkins opstarten, nadat je commandprompt k
 
 Probeer in te loggen in Jenkins, met de username:`admin` en password:`admin`. Jenkins zou beschikbaar moeten zijn op http://localhost:\<port\>.
 
-Kijken in de docker-compose.yml of dat je kan zien op welke poort Jenkins beschikbaar is. Als je eenmaal ingelogd bent in Jenkins dan kan je beginnen met het opzetten van een [Jenkins build straat](Jenkins build straat)
+Kijken in de docker-compose.yml of dat je kan zien op welke poort Jenkins beschikbaar is. Als je eenmaal ingelogd bent in Jenkins dan kan je beginnen met het opzetten van een [Jenkins build straat](Jenkins-build-straat)
