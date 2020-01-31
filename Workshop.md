@@ -2,7 +2,7 @@ De workshop bestaat uit verschillende onderdelen. We gaan een volledig build str
 
 Deze Git repository is niet alleen een wiki waar jullie opdachten op staan maar ook een repository die jullie nodig hebben op de opdrachten uit te voeren! 
 
-Als eerste mogen jullie deze repository forken. Als je weet wat forken is en hoe je dit moet doen in Github, fork dan deze repository en ga naar [Opzetten Jenkins](Opzetten-Jenkins).
+Als eerste mogen jullie deze repository forken. Als je weet wat forken is en hoe je dit moet doen in Github, fork dan deze repository en ga naar [Jenkins Starten](Jenkins-Starten).
 
 ## Wat is een Fork?
 Een fork is niks anders dan een copy van een repository. Door een repository te forken krijg jezelf het beheer voor de copy van de repository. 
