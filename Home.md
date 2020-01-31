@@ -5,6 +5,8 @@ Het zal wat zwoegen worden en misschien wat frustratie opleveren, maar uiteindel
 
 De workshop zal gebruik van maken van [Jenkins](https://jenkins.io/) en [Docker](https://docs.docker.com/). Docker hebben jullie als het goed is allemaal al geïnstalleerd, waardoor we meteen aan de slag kunnen. Voor als je docker nog niet geïnstalleerd hebt, zie deze [pagina](Installeren-van-Docker) om docker te installeren. 😄
 
+Voor de mensen die Docker Toolbox gebruiken, kijk even op deze [pagina](Docker-Toolbox) zodat je de opdrachten wat soepeler kan doorlopen.
+
 Wat kunnen jullie verwachten te gaan leren/kijken/begrijpen? Nou dat is het volgende!
 
 * Een beetje spelen met Jenkins
