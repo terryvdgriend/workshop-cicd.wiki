@@ -3,7 +3,7 @@ Welkom bij de CI CD workshop!
 Hier gaan jullie leren voor hoe het voelt om een CI CD build straat op te zetten.
 Het zal wat zwoegen worden en misschien wat frustratie opleveren, maar uiteindelijk hoop ik dat jullie de toegevoegd waarde zien.
 
-De workshop zal gebruik van maken van [Jenkins](https://jenkins.io/) en [Docker](https://docs.docker.com/). Docker hebben jullie als het goed is allemaal al geïnstalleerd, waardoor we meteen aan de slag kunnen. Voor als je docker nog niet geïnstalleerd hebt, zie deze pagina om docker te installeren. 😄
+De workshop zal gebruik van maken van [Jenkins](https://jenkins.io/) en [Docker](https://docs.docker.com/). Docker hebben jullie als het goed is allemaal al geïnstalleerd, waardoor we meteen aan de slag kunnen. Voor als je docker nog niet geïnstalleerd hebt, zie deze [pagina](Installeren-van-Docker) om docker te installeren. 😄
 
 Wat kunnen jullie verwachten te gaan leren/kijken/begrijpen? Nou dat is het volgende!
 
