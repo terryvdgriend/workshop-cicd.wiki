@@ -16,6 +16,6 @@ Wat kunnen jullie verwachten te gaan leren/kijken/begrijpen? Nou dat is het volg
 * Het laten failen van een build testen omvallen
 * Als laatste het deployen van je code naar een omgeving! 
 
-Ga naar [Workshop](Workshop) om te beginnen met de workshop. 
+Ga naar [Workshop](Workshop) om te beginnen met de opdrachten. 
 
 ![](https://slideplayer.com/slide/14081624/86/images/73/DevOps+isn%E2%80%99t+magic+9%2F19%2F2018+3%3A33+PM.jpg)
