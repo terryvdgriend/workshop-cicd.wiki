@@ -1,4 +1,4 @@
-De workshop bestaan uit verschillende onderdelen. We gaan een volledig build straat opzetten van A tot Z, maar voordat we kunnen beginnen gaan we eerste even wat voor bereidingen doen. 
+De workshop bestaat uit verschillende onderdelen. We gaan een volledig build straat opzetten van A tot Z, maar voordat we kunnen beginnen gaan we eerste even wat voorbereidingen doen. 
 
 Deze Git repository is niet alleen een wiki waar jullie opdachten op staan maar ook een repository die jullie nodig hebben op de opdrachten uit te voeren! 
 
