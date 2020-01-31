@@ -3,8 +3,9 @@ Voorals je van te voren Docker nog niet geïnstalleerd had staan op je Laptop da
 [Mac](https://docs.docker.com/docker-for-mac/install/) 
 
 **Beide zijn nodig!**
-(Linux Docker)[https://docs.docker.com/install/linux/docker-ce/ubuntu/#install-docker-engine---community-1]
-(Linux Docker compose)[https://docs.docker.com/compose/install/#install-compose] 
+
+[Linux Docker](https://docs.docker.com/install/linux/docker-ce/ubuntu/#install-docker-engine---community-1)
+[Linux Docker compose](https://docs.docker.com/compose/install/#install-compose)
 
 Voor Windows hebben een speciaaltje te pakken, hier zitten namelijk wat eisen aanvast. Docker voor Windows heeft twee smaken één die werkt op Windows 10 Pro, Enterprise en Education, en de andere op alles na Windows 7. 
 
