@@ -1,2 +1,2 @@
 * [Docker Toolbox](Docker-Toolbox)
-* [Opdrachten](Opdrachten)
+* [Workshop](Workshop)
