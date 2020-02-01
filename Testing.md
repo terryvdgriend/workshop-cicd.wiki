@@ -19,7 +19,7 @@ De e2e testen zijn daarom ook zo geschreven dat ze beide applicaties nodig hebbe
 #### Docker
 Om de applicaties te draaien gaan jullie gebruik maken van Docker Compose. Docker is een techniek op applicaties in een geïsoleerde omgevingen te draaien en met Docker Compose kan je die geïsoleerde omgevingen samenbrengen. 
 
-Op de [commands pagina](steps-command) staan docker-compose command die een bepaalde volgorde uitvoerd moeten worden in de map `ci`, gebruikt de docker-compose commands die `-f docker-compose-e2e.yml` in zich hebben.
+Op de [commands pagina](steps-commands) staan docker-compose command die een bepaalde volgorde uitvoerd moeten worden in de map `ci/code`, gebruikt de docker-compose commands die `-f docker-compose-e2e.yml` in zich hebben.
 
 #### Opruimen e2e omgeving
 Nadat de testen gedraaid zijn moet de e2e omgeving wel opgeruimd worden. Vervang de `echo` in de *post* blok door een docker-compose command. 
