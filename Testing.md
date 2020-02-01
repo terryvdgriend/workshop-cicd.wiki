@@ -16,9 +16,6 @@ Voor de frontend applicatie zijn geen unit testen geschreven maar wel e2e testen
 
 De e2e testen zijn daarom ook zo geschreven dat ze beide applicaties nodig hebben om te kunnen slagen. Nu is het aan jullie om te zorgen dat beide applicaties draaien voordat de e2e testen uitgevoerd worden.
 
-#### Terug zetten gebouwde frontend
-Voordat we de e2e testen kunnen draaien moeten we eerst zorgen dat de gebouwde frontend applicatie terug gezet wordt in de frontend map. Dit kan je doen door tegen hanger te gebruiken van het `stash` command.
-
 #### Docker
 Om de applicaties te draaien gaan jullie gebruik maken van Docker Compose. Docker is een techniek op applicaties in een geïsoleerde omgevingen te draaien en met Docker Compose kan je die geïsoleerde omgevingen samenbrengen. 
 
