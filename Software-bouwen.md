@@ -21,6 +21,6 @@ Zoek op deze [pagina](steps-commands) de commands op, die je moet gebruiken om d
 
 Als jullie de Jenkinsfile aangepast hebben moeten jullie de aanpassingen committen en pushen. Als je daarna opnieuw op `Build Now` drukt dan zal je zien er een tweede build poging bijkomt. 
 
-Als deze nog steeds succesvol dan gaan we de Jenkinsfile uitbreiden met [Statische code analyze](statische-code-analyze).
+Als deze nog steeds succesvol dan gaan we de Jenkinsfile uitbreiden met [Statische code analyze](Statische-code-analyze).
 
 
