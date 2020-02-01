@@ -1,6 +1,6 @@
 Het starten van je eerste build poging is gelukt, maar we zijn er nog lang niet. Je vraagt je misschien af wat er nu allemaal is gebeurt en wat je build precies heeft gedaan. Klik op de eerste build poging (het blauwen bolletje met #1) en klik op `Open Blue Ocean`.
 
-![blue_ocean_pipeline](https://user-images.githubusercontent.com/5868069/73592349-9a084480-44f9-11ea-8e2c-badb63f431af.PNG)
+![blue_ocean_pipeline](https://user-images.githubusercontent.com/5868069/73593898-f4f56800-4508-11ea-9c46-2fc4003f557c.PNG)
 
 Dit is de build straat die we gaan uitbreiden en aan het eind van deze workshop is het de bedoeling dat jullie allemaal de voorbeeld applicatie gebouwd, getest en gedeployed hebben. Deze build straat wordt ook een _Pipeline_ genoemd en die komt niet zomaar ergens vandaan. 
 
