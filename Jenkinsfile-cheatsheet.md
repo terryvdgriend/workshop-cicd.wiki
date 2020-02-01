@@ -82,5 +82,5 @@ stage('Build') {
     }
   }
 }
-
+```
 Wil je meer weten over de Jenkins pipeline syntax bekijk dan deze [Jenkins documentatie](https://jenkins.io/doc/book/pipeline/syntax/)
