@@ -17,9 +17,10 @@ Op deze [pagina](Jenkinsfile-cheatsheet) staat alles wat jullie nodig hebben om 
 ## Aanpassen Jenkinsfile
 Het enige wat de onze job nu doet is tekst printen, opzich wel leuk maar daarmee wordt natuurlijk geen software gebouwd. We gaan de Jenkinsfile zo aanpassen we onze software kunnen gaan bouwen.
 
-Zoek op deze [pagina](steps-commands) de commands op, die je moet gebruiken om de stages _Prepare_ en _Build_ de laten werken door de echo command te vervangen.
+In de Git repository in de map `code` staan twee applicaties, een frontend en een backend. Zoek op de [pagina](steps-commands) de commands op om in de stages _Prepare_ en _Build_ de `echo` commands te vervangen.
 
-Als jullie de Jenkinsfile aangepast hebben moeten jullie de aanpassingen committen en pushen. Als je daarna opnieuw op `Build Now` drukt dan zal je zien er een tweede build poging bijkomt. 
+De commands moeten ervoor zorgen dat zowel de frontend als backend voorbereid en gebouwt wordt.  
+Als jullie de Jenkinsfile aangepast hebben, dan commit en push je de aanpassingen. Als je daarna opnieuw op `Build Now` drukt dan zal je zien er een tweede build poging bijkomt. 
 
 Als deze nog steeds succesvol dan gaan we de Jenkinsfile uitbreiden met [Statische code analyze](Statische-code-analyze).
 
