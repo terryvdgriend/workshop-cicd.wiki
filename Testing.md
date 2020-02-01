@@ -29,4 +29,4 @@ Nadat de testen gedraaid zijn moet de e2e omgeving wel opgeruimd worden. Vervang
 
 Commit en push de aangepaste Jenkinfile en voer een nieuwe build uit. Als het goed is moet de build nog steeds slagen. Als er testen falen dan is er iets mis met de e2e omgeving en zijn er verkeerde commands gebruikt.
 
-Na het uitvoeren van de testen komt het belangrijkste (Deployen)[Deployen]
+Na het uitvoeren van de testen komt het belangrijkste [Deployen](Deployen).
