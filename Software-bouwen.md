@@ -18,8 +18,9 @@ Op deze [pagina](Jenkinsfile-cheatsheet) staat alles wat jullie nodig hebben om 
 Het enige wat de job nu doet is tekst printen, opzich wel leuk maar daarmee wordt natuurlijk geen software gebouwd. We gaan de Jenkinsfile zo aanpassen we onze software kunnen gaan bouwen.
 
 In de Git repository in de map `code` staan twee applicaties, een frontend en een backend.  
-Zoek op de [commands](steps-commands) pagina de commands op om in de stages _Prepare_ en _Build_ de `echo` commands te vervangen door de werkelijke commands.  
-De commands moeten ervoor zorgen dat zowel de frontend als backend voorbereid en gebouwt wordt.
+Zoek op de [commands](steps-commands) pagina de commands op om in de stages _Prepare_ en _Build_ de `echo` commands te vervangen door de werkelijke commands.
+
+De commands moeten ervoor zorgen dat zowel de frontend als backend voorbereid en gebouwt wordt. In de _Build_ stage staat ook een **post** blok, zorg dat hierin de gebouwde frontend applicatie opgeslagen worden.
 
 Als jullie de Jenkinsfile aangepast hebben, dan commit en push je de aanpassingen. Als je daarna opnieuw op `Build Now` drukt, dan zal je zien dat er een tweede build poging bijkomt. 
 
