@@ -21,4 +21,4 @@ Om de applicaties te draaien gaan jullie gebruik maken van Docker Compose. Docke
 
 Op de [commands pagina](steps-command) staan docker-compose command die een bepaalde volgorde uitvoerd moeten worden in de map `ci`, gebruikt de docker-compose commands die `-f docker-compose-e2e.yml` in zich hebben.
 
-Commit en push de aangepaste Jenkinfile en voer een nieuwe build uit. Als het goed is moet de build nog steeds slagen. 
+Commit en push de aangepaste Jenkinfile en voer een nieuwe build uit. Als het goed is moet de build nog steeds slagen.
