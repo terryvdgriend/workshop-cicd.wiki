@@ -15,5 +15,5 @@ Wat we als eerste gaan doen is een nieuwe job aanmaken van het type pipeline. Je
 
 Klik op **New Item** om een job aan te kunnen maken.
 
-Als het gelukt is om een job aan te maken dan kom je op een pagina terecht om je job te gaan configureren.
+Als het gelukt is om een job aan te maken dan kom je op een pagina terecht om je job te gaan instellen.
 Hiervoor gaan we naar de volgende opdracht: [Github koppelen](Github-koppelen)
