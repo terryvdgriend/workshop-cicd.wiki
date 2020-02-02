@@ -10,5 +10,5 @@ Een fork is niks anders dan een copy van een repository. Door een repository te 
 Dit betekent dat je op je eigen fork kan branches, mergen, committen, eigenlijk alles. Dit kan allemaal zonder de originele repository te beïnvloeden. 
 
 ### Hoe maak je een fork
-Zie je het onderstaande plaatje? klik op de knop _fork_ rechtsbovenin de pagina. Als je op de knop _fork_ hebt geklikt dan komt je terecht in een copy van deze repository die \<username>/workshop-cicd heeft.
+Zie je het onderstaande plaatje? klik op de knop **fork** rechtsbovenin de pagina. Als je op de knop **fork** hebt geklikt dan komt je terecht in een copy van deze repository die \<username>/workshop-cicd heeft.
 ![Forking!](https://help.github.com/assets/images/help/repository/fork_button.jpg)
