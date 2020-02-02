@@ -3,7 +3,7 @@ Welkom bij de CI CD workshop!
 Hier gaan jullie leren voor hoe het voelt om een CI CD build straat op te zetten.
 Het zal wat zwoegen worden en misschien wat frustratie opleveren, maar uiteindelijk hoop ik dat jullie de toegevoegd waarde zien.
 
-De workshop zal gebruik van maken van [Jenkins](https://jenkins.io/) en [Docker](https://docs.docker.com/). Docker hebben jullie als het goed is allemaal al geïnstalleerd, waardoor we meteen aan de slag kunnen. Voor als je docker nog niet geïnstalleerd hebt, zie deze [pagina](Installeren-van-Docker) om docker te installeren. 😄
+De workshop zal gebruik maken van [Jenkins](https://jenkins.io/) en [Docker](https://docs.docker.com/). Docker hebben jullie als het goed is allemaal al geïnstalleerd, waardoor we meteen aan de slag kunnen. Voor als je docker nog niet geïnstalleerd hebt, zie deze [pagina](Installeren-van-Docker) om docker te installeren. 😄
 
 Voor de mensen die Docker Toolbox gebruiken, kijk even op deze [pagina](Docker-Toolbox) zodat je de opdrachten wat soepeler kan doorlopen.
 
@@ -13,7 +13,7 @@ Wat kunnen jullie verwachten te gaan leren/kijken/begrijpen? Nou dat is het volg
 * Forken van een git repository
 * Weten wat het is om coding-guidelines te gebruiken
 * Verschil tussen lokaal software bouwen en op een CI omgeving
-* Het laten failen van een build testen omvallen
+* Verschillende soorten testen uitvoeren
 * Als laatste het deployen van je code naar een omgeving! 
 
 Ga naar [Workshop](Workshop) om te beginnen met de opdrachten. 
