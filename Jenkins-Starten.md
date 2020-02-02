@@ -1,16 +1,16 @@
-Zoals je gelezen hebt gaan we in deze workshop met Jenkins werken. Jenkins is een opensource CI/CD platform waarmee jezelf helemaal in de regie bent om alles wat je maar kan bedenken te automatiseren, bouwen, testen en deployen.
+Zoals je gelezen hebt gaan we in deze workshop met Jenkins werken. Jenkins is een opensource CI/CD platform waarmee jezelf de regie in handen hebt om alles wat je maar kan bedenken te automatiseren, bouwen, testen en deployen.
 
 Maar zoals een wel bekende gezegde luid _'with great power comes great responsibility'_ geld dat ook voor Jenkins. Om de opdrachten zo soepel mogelijk te laten verlopen is er een jenkins omgeving klaargezet in Docker.
 
 ## Git repository clonen
-Om zelf Jenkins te draaien op je laptop zal je de geforkte repository op je laptop ergens moeten clonen, hierin staan nog meer bestanden die je nodig hebt voor de opdrachten. Dus het is makkelijk om het op een beetje bereikbare plek neer te zetten.
+Om zelf Jenkins op je laptop te draaien, zal je de geforkte repository op je laptop ergens moeten clonen. In de repository staan bestanden die je nodig zal hebben voor de opdrachten. Het is makkelijk om de clone op een beetje bereikbare plek neer te zetten.
 
 ## Jenkins opstarten
 Sommige van jullie hebben vast al even door de repository heen zitten klikken om te kijken wat er zoal in de repository zit.
 
 In de map `ci/jenkins` zie je als het goed is één bestand staan `docker-compose.yml`. Door gebruik te maken van docker-compose kunnen we met dit bestand lokaal op jullie laptops Jenkins opstarten.
 
-Nu komt het eerste gedeelte waar jullie zelf iets moeten gedaan doen. Hieronder staat een lijstje van de docker-compose commands, een van de commands zorgt ervoor dat Jenkins opgestart wordt.
+Nu komt het eerste gedeelte waar jullie zelf iets moeten gedaan doen. Hieronder staat een lijstje van de docker-compose commands, een van de commands zorgt ervoor dat Jenkins opgestart wordt. Voer het commando uit in de `ci/jenkins` map.
 
 * docker-compose start
 * docker-compose exec
@@ -24,8 +24,8 @@ Creating network "jenkins_default" with the default driver
 Creating jenkins_jenkins_1 ... done
 Attaching to jenkins_jenkins_1
 ```
-Als je het bovenstaande ziet dan zal Jenkins opstarten, nadat je commandprompt klaar is met het printen van een stuk tekst en je ziet `Jenkins is fully up and running` dan op Jenkins opgestart.
+Als je het bovenstaande ziet dan zal Jenkins opstarten, nadat je command prompt klaar is met het printen van tekst en je ziet `Jenkins is fully up and running` dan op Jenkins opgestart.
 
 Probeer in te loggen in Jenkins, met de username:`admin` en password:`admin`. Jenkins zou beschikbaar moeten zijn op http://localhost:<port\>.
 
-Kijken in de docker-compose.yml of dat je kan zien op welke poort Jenkins beschikbaar is. Als je eenmaal ingelogd bent in Jenkins dan kan je beginnen met het opzetten van een [Jenkins build straat](Jenkins-build-straat)
+Kijken in de docker-compose.yml of dat je kan zien op welke poort Jenkins beschikbaar is. Als je eenmaal ingelogd bent in Jenkins dan kan je beginnen met het opzetten van een [Jenkins build straat](Jenkins-build-straat).
