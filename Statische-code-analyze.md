@@ -12,6 +12,6 @@ Commit en push de aanpassingen en start weer een nieuwe bouw poging.
 ### Gefaalde build
 Deze keer zal je merken dat de build zal falen, en dit is goed! In backend code zit namelijk een kleine fout, iemand is een `;` vergeten.
 
-Als je de bouwpoging opent in Blue Ocean dan zal je zien dat de statische code analyze van de backend gefaald is. Pas het bestand in de backend code aan die in de build genoemd wordt, commit en push daarna de aanpassingen.
+Als je de bouwpoging opent in Blue Ocean dan zal je zien dat de statische code analyze van de backend is gefaald. Pas het bestand in de backend code aan die in de build genoemd wordt, commit en push daarna de aanpassingen.
 
 Draai de build opnieuw en je zal zien dat de build dit keer zal slagen. Nu we onze statische code analyze gedaan hebben gaan we de [testen draaien](Testing) van onze software.
