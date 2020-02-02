@@ -1,10 +1,9 @@
-Zoals je gelezen hebt gaan we in deze workshop met Jenkins werken. Jenkins is een opensource CI/CD platform waarmee jezelf helemaal in de regie bent om alles wat je maar kan bedenken te automatiseren, bouwen, testen en deployen wat je wil.
+Zoals je gelezen hebt gaan we in deze workshop met Jenkins werken. Jenkins is een opensource CI/CD platform waarmee jezelf helemaal in de regie bent om alles wat je maar kan bedenken te automatiseren, bouwen, testen en deployen.
 
-Maar zoals een wel bekende gezegde luid _'with great power comes great responsibility'_ geld dat ook voor Jenkins.   
-Om de opdrachten zo soepel mogelijk te laten verlopen heb ik voor jullie een jenkins omgeving in Docker klaargezet.
+Maar zoals een wel bekende gezegde luid _'with great power comes great responsibility'_ geld dat ook voor Jenkins. Om de opdrachten zo soepel mogelijk te laten verlopen is er een jenkins omgeving klaargezet in Docker.
 
 ## Git repository clonen
-Om zelf Jenkins te draaien op jullie laptop zullen je de geforkte repository op jullie laptop ergens moeten clonen, hierin staan nog meer bestanden die jullie moeten gaan tijdens de opdrachten. Dus het is makkelijk een het op een beetje bereikbare plek neer te zetten.
+Om zelf Jenkins te draaien op je laptop zal je de geforkte repository op je laptop ergens moeten clonen, hierin staan nog meer bestanden die je nodig hebt voor de opdrachten. Dus het is makkelijk om het op een beetje bereikbare plek neer te zetten.
 
 ## Jenkins opstarten
 Sommige van jullie hebben vast al even door de repository heen zitten klikken om te kijken wat er zoal in de repository zit.
