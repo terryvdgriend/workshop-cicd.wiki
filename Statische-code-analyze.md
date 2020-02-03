@@ -6,7 +6,8 @@ Coding guidelines gebruik je om te zorgen dat alle code hetzelfde eruit ziet vol
 Dit doen we om het volgende te kunnen voorkomen.
 ![tab_spaces](https://www.abeautifulsite.net/uploads/2014/11/tabs-vs-spaces.png?width=600&key=29cda4b653fdba8e3d79bd26fdb9bdb84313c2456f361199aee93b53303b96bd)
 
-In de Jenkinsfile zie je ook een stage staan genaamd Static Analysis. Zorg ervoor dat de voor de frontend als de backend een statische code analyze uitgevoerd wordt, door de stage aanpassen met de juiste commands.
+### Uitvoeren Analyze
+In de Jenkinsfile zie je ook een stage staan genaamd Static Analysis. Zorg ervoor dat zowel voor de frontend als de backend een statische code analyze uitgevoerd wordt, door de stage aanpassen met de juiste commands.
 Commit en push de aanpassingen en start weer een nieuwe bouw poging. 
 
 ### Gefaalde build
