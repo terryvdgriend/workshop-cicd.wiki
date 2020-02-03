@@ -1,4 +1,4 @@
-Welkom in Jenkins, nu Jenkins eenmaal opgestart is gaan we proberen een build straat op te zetten. Een build straat onzorgt je om steeds zelf een aantal commando's in een bepaalde volgorde uit tevoeren.
+Welkom in Jenkins, nu Jenkins eenmaal opgestart is gaan we proberen een build straat op te zetten. Een build straat onzorgt je om steeds zelf een aantal commando's in een bepaalde volgorde uit te voeren.
 
 Als je software maakt dan kijk je niet alleen naar of dat je software compileert, bouwt en draait, maar ook of dat alle testen geslaagd, en of dat het niet alleen werkt op jouw omgeving.
 
