@@ -17,9 +17,11 @@ Met behulp van deze [pagina](docker-compose) kan je de docker-compose.yml gaan i
 Als de build succesvol is dan kan je nu gaan kijken of de software goed gedeployed is. Ga naar http://localhost:4200, zie je een lijst met vier gebruikers? Dan heb je een complete build straat gemaakt. 🎉 
 
 # Wat nu
-Mocht je na deze workshop meer willen weten over Docker en Jenkins. Daan hier een aantal cursussen die je kan volgen. Ze zijn niet gratis maar leggen goed uit wat je allemaal kan met Docker en Jenkins.
+Mocht je na deze workshop meer willen weten over Docker en Jenkins. Dan staan hier een aantal cursussen die je kan volgen. Ze zijn niet gratis maar leggen goed uit wat je allemaal kan met Docker en Jenkins. 
 
-Docker: https://www.udemy.com/course/docker-mastery/
+Docker: https://www.udemy.com/course/docker-mastery/  
 Jenkins: https://www.udemy.com/course/learn-devops-ci-cd-with-jenkins-using-pipelines-and-docker/
+
+Het is tegenwoordig zelfs mogenlijk om gelijk via Github acties uit te voeren. Kijk als je klaar bent bij de Actions stap, hier krijg je 2000 minuten gratis van per maand!
 
 
